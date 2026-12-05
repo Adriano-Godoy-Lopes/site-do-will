@@ -200,7 +200,7 @@
     display: flex; flex-direction: column; gap: 14px;
   }
   .service--accent { background: var(--signal); color: #fff; }
-  .service--accent p { color: rgba(255,255,255,.88); }
+  .service.service--accent p { color: rgba(255,255,255,.9); }
   .service h3 { font-size: 1.6rem; }
   .service p { margin: 0; color: var(--ink-soft); }
   .service .more {
@@ -211,7 +211,8 @@
 
   /* Galeria */
   .gallery { display: grid; gap: 14px; }
-  @media (min-width: 720px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery figure:first-child { grid-row: span 2; } }
+  .gallery img { aspect-ratio: 4 / 5; }
+  @media (min-width: 720px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
   .gallery figure { margin: 0; overflow: hidden; border-radius: 22px; }
   .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
   .gallery figure:hover img { transform: scale(1.03); }
@@ -381,7 +382,7 @@
   </div>
 
   <div class="stats" role="list">
-    <div role="listitem"><strong>1.594<span>+</span></strong><span class="label">seguidores no Instagram</span></div>
+    <div role="listitem"><strong>—</strong><span class="label">pessoas inscritas na avaliação</span></div>
     <div role="listitem"><strong>359</strong><span class="label">publicações</span></div>
     <div role="listitem"><strong>Online</strong><span class="label">treine de qualquer lugar</span></div>
   </div>
@@ -424,7 +425,7 @@
   <section id="sobre" style="border-top: 1px solid var(--rule);">
     <div class="wrap split">
       <figure class="portrait">
-        <img src="willian.jpg" alt="Willian Castro, personal trainer" width="640" height="640" loading="lazy">
+        <img src="willian.jpg" alt="Willian Castro, personal trainer" width="640" height="640">
       </figure>
       <div>
         <span class="eyebrow">Sobre mim</span>
