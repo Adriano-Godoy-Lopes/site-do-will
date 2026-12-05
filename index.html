@@ -164,7 +164,7 @@
   .collage .sq + .sq { aspect-ratio: 1; }
 
   .stats {
-    display: grid; grid-template-columns: repeat(3, 1fr);
+    display: grid; grid-template-columns: 1fr;
     border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
     background: var(--paper-deep);
   }
@@ -212,7 +212,7 @@
   /* Galeria */
   .gallery { display: grid; gap: 14px; }
   .gallery img { aspect-ratio: 4 / 5; }
-  @media (min-width: 720px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 720px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
   .gallery figure { margin: 0; overflow: hidden; border-radius: 22px; }
   .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
   .gallery figure:hover img { transform: scale(1.03); }
@@ -373,9 +373,9 @@
       </div>
 
       <div class="collage" aria-hidden="true">
-        <img class="tall" src="post-physique.jpg" alt="" width="720" height="810">
-        <img class="sq" src="post-lunge.jpg" alt="" width="720" height="753">
-        <img class="sq" src="post-lake.jpg" alt="" width="720" height="910">
+        <img class="tall" src="post-selfie.jpg" alt="" width="720" height="955">
+        <img class="sq" src="post-physique.jpg" alt="" width="720" height="810">
+        <img class="sq" src="post-treadmill.jpg" alt="" width="600" height="761">
         <div class="sticker"><strong>Online</strong>Treine de qualquer lugar, com acompanhamento</div>
       </div>
     </div>
@@ -383,8 +383,6 @@
 
   <div class="stats" role="list">
     <div role="listitem"><strong>—</strong><span class="label">pessoas inscritas na avaliação</span></div>
-    <div role="listitem"><strong>359</strong><span class="label">publicações</span></div>
-    <div role="listitem"><strong>Online</strong><span class="label">treine de qualquer lugar</span></div>
   </div>
 
   <section id="servicos">
@@ -415,7 +413,6 @@
       <span class="eyebrow">Na prática</span>
       <h2 class="h2" style="margin-bottom: 40px; max-width: 16ch;">Treino de verdade, sem filtro</h2>
       <div class="gallery">
-        <figure><img src="post-physique.jpg" alt="Willian Castro em pose de físico" width="720" height="810" loading="lazy"><figcaption>Físico e constância</figcaption></figure>
         <figure><img src="post-lunge.jpg" alt="Willian Castro fazendo um alongamento de avanço ao ar livre" width="720" height="753" loading="lazy"><figcaption>Treino ao ar livre</figcaption></figure>
         <figure><img src="post-lake.jpg" alt="Willian Castro em um deck à beira do lago" width="720" height="910" loading="lazy"><figcaption>Rotina e descanso</figcaption></figure>
       </div>
